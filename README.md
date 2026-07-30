@@ -69,7 +69,7 @@ No dates. Hashes first, promises second.
 
 [Hom3 Ethos - source verified](https://hom3.org/demo/ethos)
 
-##Demo
+## Demo
 
 [Hom3 WebDemo](https://hom3.org/demo)
 
