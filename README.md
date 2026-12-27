@@ -1,83 +1,28 @@
-# Hom3
-Desktop, Mobile, custom OS, and Hardware. Mostly source-viewable. 2,600 line rust os may go open source. Mobile HOM3 deck targeting launch on crowd supply.
+# HOM3
 
-**Sovereign, local-first computing.**
+**Private computing that is yours: an app, an operating system and a handheld computer.** They run on
+your own machine, and nothing phones home.
 
-HOM3 Technologies builds software, hardware, and an operating system for people who want computing that is local, verifiable, and theirs. Everything runs on your machine. Nothing phones home.
+[Click through the app in your browser](https://hom3.org/demo/). Nothing to install, no sign-up.
 
-[hom3.org](https://hom3.org)
+| Project | What it is | Where it stands |
+|---|---|---|
+| **[HOM3OS](https://github.com/onePaulKrause/hom3os)** | Our own operating system, with its own Rust kernel. HOM3 Linux, built on Armbian, runs beside it as a guest | Alpha 1, for the Orange Pi 5 Plus, and in a window on a PC. The code is on GitHub. [Official images](https://hom3.org/os.html#images) come only from hom3.org |
+| **[HOM3 Desktop](https://github.com/onePaulKrause/hom3-desktop)** | The app: an AI workspace for Windows, macOS and Linux | Released, free for personal use |
+| **[HOM3 Deck](https://hom3.org/deck.html)** | A handheld computer that runs HOM3OS | [Waitlist open](https://hom3.org/deck.html#waitlist) |
+| **[identitytrusts](https://github.com/onePaulKrause/identity-trusts)** | Watermarking and provenance tools | Public |
+| **[hom3init](https://github.com/onePaulKrause/hom3init)** | A small start-up program for Linux, MIT licensed | Published in July 2026 |
 
----
+## What we hold to
 
-## Principles
-
-- **Local-first.** Full function offline. Airgap-capable by design.
-- **No tracking.** No analytics, no cookies, no telemetry. Not reduced — absent.
-- **Verifiable.** Every release ships with SHA-256 checksums and Ed25519 signatures. Don't trust — verify.
-- **Provenance.** Append-only, Bitcoin-anchored logbook for artifacts and events. Patent pending.
+- **Local first.** The app works offline, and a new install starts with its network off.
+- **No tracking.** No analytics, no telemetry, no tracking cookies.
+- **Checkable.** Every download has its SHA-256 at [hom3.org/sha](https://hom3.org/sha/). If they differ,
+  don't run it. Tell us.
 - **Yours.** Your keys, your data, your hardware.
 
-## The line
-
-| Project | What | Status |
-|---|---|---|
-| **HOM3** | Local-first AI workspace — macOS · Windows · Linux | V2 shipping — [HOM3 Desktop Github](https://github.com/onePaulKrause/hom3-desktop) |
-| **HOM3 MobileDeck** | Handheld sovereign terminal (RK3588) | Crowd Supply, upcoming — [hom3.org/deck](https://hom3.org/deck) |
-| **HOM3os** | Purpose-built OS for HOM3 hardware | released Boot-Init MIT — [OS Github](https://github.com/onePaulKrause/hom3init) |
-| **identitytrusts** | Provenance & watermarking primitives — Ed25519 · SHA-256 · DCT/QIM | [identitytrusts.org](https://identitytrusts.org) |
-| **LVL5** | Falling blocks in five dimensions. Because we could. | [lvl5.hom3.org](https://lvl5.hom3.org) |
-
-## Verify
-
-Current release — HOM3 v2
-```
-Artifact	SHA-256
-`hom3v2official.zip`	`9bc295b368ac75dbd5f5594def6af28160743a43921b2ce84a55ddde82b7e821`
-```
-One file, every platform — Windows · macOS · Linux. Windows and Linux install
-fully offline; macOS fetches its vendored wheels once on first install.
-Mirrored at hom3.org/sha — the artifact and its hash
-never live on only one channel.
-
-Verify your download:
-```
-Windows   Get-FileHash hom3v2official.zip -Algorithm SHA256
-macOS     shasum -a 256 hom3v2official.zip
-Linux     sha256sum hom3v2official.zip
-```
-
-If a hash doesn't match, don't run it. Tell us.
-
-## Roadmap
-
-1. Signing key publication + anchor - DONE
-2. `/proofs` — checksums and signatures for all shipped builds - DONE
-3. Provenance whitepaper — V1 released [Whitepaper v1](https://hom3.org/whitepaper)
-4. HOM3os source release - DONE [Hom3init](https://github.com/onePaulKrause/Hom3init)
-5. HOM3 Deck hardware documentation - DONE [Hackaday project Hom3](https://hackaday.io/project/206158-hom3-sovereign-compute-going-mobile-soon)
-6. Packages: Umbrel · Start9 - Docker
-7. MobileHom3 Deck pre-order
-8. Full integrated Sovereignty Stack Available
-
-No dates. Hashes first, promises second.
-
-## Manifesto
-
-[hom3.org/manifesto](https://hom3.org/manifesto)
-
-## Ethos
-
-[Hom3 Ethos - source verified](https://hom3.org/demo/ethos)
-
-## Demo
-
-[Hom3 WebDemo](https://hom3.org/demo)
-
-## License
-
-Per-subtree — see `LICENSE` files. HOM3os licensing will be announced with its source release.
-
----
+Each repository has its own license. HOM3 Desktop and HOM3OS are source available, for personal use.
+Companies: contact@hom3.org.
 
 *Patent pending.*
 
